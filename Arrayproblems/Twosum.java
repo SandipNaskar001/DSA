@@ -1,4 +1,4 @@
-package Arrayproblems;
+
 // brute forse two sum arr 5 2 11 7 15 target 9 finding pair
 public class Twosum {
     public static void main(String[] args) {
